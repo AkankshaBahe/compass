@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Compass — support assistant</title>
+    <meta name="description" content="A support assistant built with Spring AI: retrieval over a knowledge base, chat memory and tool calling." />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <div class="brand"><span class="mark">◈</span> Compass</div>
+        <p class="tagline">Support assistant for a small store. Answers come from the knowledge base and the order system, and it shows you which.</p>
+      </header>
+
+      <main class="chat" id="chat">
+        <div class="msg bot">
+          <div class="bubble">Hi. Ask me about an order, a refund, delivery or your account. If I look something up in the order system, you will see the tool call underneath.</div>
+        </div>
+      </main>
+
+      <div class="examples" id="examples"></div>
+
+      <form class="composer" id="composer">
+        <input id="message" placeholder="Ask something…" autocomplete="off" />
+        <button type="submit" id="send">Send</button>
+      </form>
+
+      <footer class="foot">
+        <span id="engine">engine: checking…</span>
+        <span>Spring Boot 3 · Spring AI · vector store · chat memory · tool calling</span>
+      </footer>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>

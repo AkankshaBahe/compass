@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: compass
+
+server:
+  port: ${PORT:8080}
+
+logging:
+  level:
+    root: info
+    org.springframework.ai: info
