@@ -3,6 +3,9 @@
 A support assistant built with Spring AI: it answers from a small knowledge base, remembers the conversation, and calls a tool to look up an order. It runs with **no model key** — and every part of the pipeline around the model is the real thing.
 
 **Live demo:** https://compass-557t.onrender.com
+
+**First load:** free hosting sleeps after a quiet spell, so the first visit can take up to a minute. After that it is quick.
+
 **Code:** https://github.com/AkankshaBahe/compass
 
 ![Asking about an order, with the tool call and the retrieved passages shown](docs/images/chat.png)
@@ -90,7 +93,7 @@ Java 21 and Maven. No key, no database, no external service.
 
 ## Deployment
 
-`Dockerfile` builds with Maven and runs the jar on `$PORT`. The live demo is a free container instance, so the first request after a quiet spell takes a few seconds.
+`Dockerfile` builds with Maven and runs the jar on `$PORT`. The live demo is a free container instance, so the first request after a quiet spell can take up to a minute.
 
 ## What I would add next
 
