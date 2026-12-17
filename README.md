@@ -2,7 +2,7 @@
 
 A support assistant built with Spring AI: it answers from a small knowledge base, remembers the conversation, and calls a tool to look up an order. It runs with **no model key** — and every part of the pipeline around the model is the real thing.
 
-**Live demo:** COMPASS_URL_PLACEHOLDER
+**Live demo:** https://compass-557t.onrender.com
 **Code:** https://github.com/AkankshaBahe/compass
 
 ![Asking about an order, with the tool call and the retrieved passages shown](docs/images/chat.png)
